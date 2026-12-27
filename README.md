@@ -60,8 +60,6 @@
 </p>
 
 <p align="center">
-  <a href="https://i.barbarik.dev"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/pill-portfolio-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/pill-portfolio-light.svg" /><img alt="Portfolio" src="./assets/pill-portfolio-light.svg" height="30" /></picture></a>&nbsp;
-  <a href="https://kosh.barbarik.dev/download"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/pill-kosh-apk-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/pill-kosh-apk-light.svg" /><img alt="Kosh APK" src="./assets/pill-kosh-apk-light.svg" height="30" /></picture></a>&nbsp;
   <a href="https://gitlab.com/barbarik"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/pill-gitlab-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/pill-gitlab-light.svg" /><img alt="GitLab" src="./assets/pill-gitlab-light.svg" height="30" /></picture></a>&nbsp;
   <a href="https://lichess.org/@/barbarik69"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/pill-lichess-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/pill-lichess-light.svg" /><img alt="Lichess" src="./assets/pill-lichess-light.svg" height="30" /></picture></a>&nbsp;
   <a href="https://www.chess.com/member/rishumisra"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/pill-chesscom-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/pill-chesscom-light.svg" /><img alt="Chess.com" src="./assets/pill-chesscom-light.svg" height="30" /></picture></a>&nbsp;
