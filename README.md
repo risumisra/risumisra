@@ -1,0 +1,70 @@
+<p align="center">
+  <a href="https://i.barbarik.dev">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" />
+      <img alt="Shaurya (Barbarik)" src="./assets/hero-light.svg" width="100%" />
+    </picture>
+  </a>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/section-projects-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/section-projects-light.svg" />
+    <img alt="Projects" src="./assets/section-projects-light.svg" width="100%" />
+  </picture>
+</p>
+
+<p align="center">
+  <a href="https://kosh.barbarik.dev">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/card-kosh-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/card-kosh-light.svg" />
+      <img alt="Kosh" src="./assets/card-kosh-light.svg" width="100%" />
+    </picture>
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://checkmate.barbarik.dev"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-checkmate-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/card-checkmate-light.svg" /><img alt="Checkmate Lab" src="./assets/card-checkmate-light.svg" width="49.2%" /></picture></a>&nbsp;
+  <a href="https://chemisphere.barbarik.dev"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-chemisphere-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/card-chemisphere-light.svg" /><img alt="Chemisphere" src="./assets/card-chemisphere-light.svg" width="49.2%" /></picture></a>
+</p>
+
+<p align="center">
+  <a href="https://i.barbarik.dev/work#vesper-browser"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-vesper-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/card-vesper-light.svg" /><img alt="Vesper Browser" src="./assets/card-vesper-light.svg" width="49.2%" /></picture></a>&nbsp;
+  <a href="https://i.barbarik.dev"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-portfolio-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/card-portfolio-light.svg" /><img alt="Portfolio" src="./assets/card-portfolio-light.svg" width="49.2%" /></picture></a>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/section-more-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/section-more-light.svg" />
+    <img alt="Stack and Chess" src="./assets/section-more-light.svg" width="100%" />
+  </picture>
+</p>
+
+<p align="center">
+  <a href="https://i.barbarik.dev/uses"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-stack-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/card-stack-light.svg" /><img alt="Tech Stack" src="./assets/card-stack-light.svg" width="49.2%" /></picture></a>&nbsp;
+  <a href="https://lichess.org/@/barbarik69"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-chess-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/card-chess-light.svg" /><img alt="Chess profiles" src="./assets/card-chess-light.svg" width="49.2%" /></picture></a>
+</p>
+
+<p align="center">
+  <a href="https://i.barbarik.dev/contact">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/footer-cta-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/footer-cta-light.svg" />
+      <img alt="Write to me" src="./assets/footer-cta-light.svg" width="100%" />
+    </picture>
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://i.barbarik.dev">Portfolio</a> ·
+  <a href="https://kosh.barbarik.dev/download">Kosh APK</a> ·
+  <a href="https://gitlab.com/barbarik">GitLab</a> ·
+  <a href="https://lichess.org/@/barbarik69">Lichess</a> ·
+  <a href="https://www.chess.com/member/rishumisra">Chess.com</a> ·
+  <a href="https://t.me/risumisra">Telegram</a> ·
+  <a href="https://instagram.com/barbarik1717">Instagram</a>
+</p>

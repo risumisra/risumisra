@@ -1,0 +1,37 @@
+<svg width="590" height="196" viewBox="0 0 590 196" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect x="0.75" y="0.75" width="588.5" height="194.5" rx="26" fill="#141414" stroke="#FFFFFF" stroke-opacity="0.11" stroke-width="1.5" />
+
+  <text x="30" y="38" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="500" letter-spacing="0.12em" fill="#A19D95">CHESS</text>
+  <line x1="88" y1="34" x2="480" y2="34" stroke="#FFFFFF" stroke-opacity="0.14" />
+  <circle cx="496" cy="34" r="3" fill="#F7F6F2" />
+  <text x="506" y="38" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="500" fill="#A19D95">LIVE</text>
+
+  <!-- Lichess tile -->
+  <rect x="30" y="58" width="256" height="84" rx="18" fill="#1B1B1B" stroke="#FFFFFF" stroke-opacity="0.11" />
+  <text x="48" y="84" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="500" letter-spacing="0.08em" fill="#A19D95">LICHESS</text>
+  <text x="48" y="114" font-family="Inter, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="22" font-weight="700" letter-spacing="-0.6" fill="#F7F6F2">barbarik69</text>
+  <text x="268" y="84" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#A19D95">↗</text>
+  <g transform="translate(236, 98)">
+    <g transform="scale(0.95)" stroke="#F7F6F2" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <path d="M5 20h14" />
+    <path d="M6.5 17.5h11l-1-3.5c-1.8-.4-2.8-1.6-2.5-3.4.3-1.4 1.3-2.5 2.7-2.9l1.3-.4L16.5 5c-.7-1.1-1.9-1.7-3.2-1.5l-1.5.2L10.3 2.5 9.8 4.4C7.9 5.5 6.8 7.5 6.8 9.8c0 1.4.4 2.7 1.1 3.8L6.5 17.5z" />
+    <circle cx="11" cy="7.2" r="0.6" fill="#F7F6F2" stroke="none" />
+  </g>
+  </g>
+
+  <!-- Chess.com tile -->
+  <rect x="304" y="58" width="256" height="84" rx="18" fill="#1B1B1B" stroke="#FFFFFF" stroke-opacity="0.11" />
+  <text x="322" y="84" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="500" letter-spacing="0.08em" fill="#A19D95">CHESS.COM</text>
+  <text x="322" y="114" font-family="Inter, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="22" font-weight="700" letter-spacing="-0.6" fill="#F7F6F2">rishumisra</text>
+  <text x="542" y="84" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#A19D95">↗</text>
+  <g transform="translate(510, 98)">
+    <g transform="scale(0.95)" stroke="#F7F6F2" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <path d="M5 20h14" />
+    <path d="M6.5 17.5h11l-1-3.5c-1.8-.4-2.8-1.6-2.5-3.4.3-1.4 1.3-2.5 2.7-2.9l1.3-.4L16.5 5c-.7-1.1-1.9-1.7-3.2-1.5l-1.5.2L10.3 2.5 9.8 4.4C7.9 5.5 6.8 7.5 6.8 9.8c0 1.4.4 2.7 1.1 3.8L6.5 17.5z" />
+    <circle cx="11" cy="7.2" r="0.6" fill="#F7F6F2" stroke="none" />
+  </g>
+  </g>
+
+  <text x="30" y="170" font-family="Inter, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="13.5" fill="#A19D95">Live Rapid, Blitz &amp; Bullet ratings synced on</text>
+  <text x="560" y="170" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="500" fill="#F7F6F2">i.barbarik.dev ↗</text>
+</svg>

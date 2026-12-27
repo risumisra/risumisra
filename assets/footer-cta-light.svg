@@ -1,0 +1,7 @@
+<svg width="1200" height="114" viewBox="0 0 1200 114" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect x="0.75" y="0.75" width="1198.5" height="112.5" rx="26" fill="#171717" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="1.5" />
+  <text x="48" y="54" font-family="Inter, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="28" font-weight="700" letter-spacing="-0.8" fill="#FFFFFF">Write to me.</text>
+  <text x="48" y="82" font-family="Inter, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="15.5" fill="#B0ABA3">Questions about Kosh, Checkmate Lab, Chemisphere, or up for a chess game.</text>
+  <rect x="974" y="37" width="178" height="42" rx="21" fill="#FFFFFF" />
+  <text x="1063" y="63" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" font-weight="600" fill="#171717">Get in touch →</text>
+</svg>
