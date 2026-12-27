@@ -60,11 +60,11 @@
 </p>
 
 <p align="center">
-  <a href="https://i.barbarik.dev">Portfolio</a> ·
-  <a href="https://kosh.barbarik.dev/download">Kosh APK</a> ·
-  <a href="https://gitlab.com/barbarik">GitLab</a> ·
-  <a href="https://lichess.org/@/barbarik69">Lichess</a> ·
-  <a href="https://www.chess.com/member/rishumisra">Chess.com</a> ·
-  <a href="https://t.me/risumisra">Telegram</a> ·
-  <a href="https://instagram.com/barbarik1717">Instagram</a>
+  <a href="https://i.barbarik.dev"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/pill-portfolio-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/pill-portfolio-light.svg" /><img alt="Portfolio" src="./assets/pill-portfolio-light.svg" height="30" /></picture></a>&nbsp;
+  <a href="https://kosh.barbarik.dev/download"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/pill-kosh-apk-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/pill-kosh-apk-light.svg" /><img alt="Kosh APK" src="./assets/pill-kosh-apk-light.svg" height="30" /></picture></a>&nbsp;
+  <a href="https://gitlab.com/barbarik"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/pill-gitlab-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/pill-gitlab-light.svg" /><img alt="GitLab" src="./assets/pill-gitlab-light.svg" height="30" /></picture></a>&nbsp;
+  <a href="https://lichess.org/@/barbarik69"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/pill-lichess-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/pill-lichess-light.svg" /><img alt="Lichess" src="./assets/pill-lichess-light.svg" height="30" /></picture></a>&nbsp;
+  <a href="https://www.chess.com/member/rishumisra"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/pill-chesscom-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/pill-chesscom-light.svg" /><img alt="Chess.com" src="./assets/pill-chesscom-light.svg" height="30" /></picture></a>&nbsp;
+  <a href="https://t.me/risumisra"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/pill-telegram-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/pill-telegram-light.svg" /><img alt="Telegram" src="./assets/pill-telegram-light.svg" height="30" /></picture></a>&nbsp;
+  <a href="https://instagram.com/barbarik1717"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/pill-instagram-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/pill-instagram-light.svg" /><img alt="Instagram" src="./assets/pill-instagram-light.svg" height="30" /></picture></a>
 </p>
